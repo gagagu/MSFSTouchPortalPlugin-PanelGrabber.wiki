@@ -16,3 +16,5 @@ You can use a HDMI Dummy Plug which emulates a screen on your Graphic card. This
 2) By Software
 You can create an virtual screen by Software, not tested by me. see [here](https://youtu.be/ybHKFZjSkVY)
 
+# Installation
+Go to the Plugin Folder and download the latest Plugin [https://github.com/gagagu/MSFSTouchPortalPlugin-PanelGrabber/tree/main/plugin](here)
