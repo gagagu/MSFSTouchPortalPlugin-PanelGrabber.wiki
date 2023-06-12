@@ -5,3 +5,14 @@ The MSFSTouchPortalPlugin-PanelGrabber is a Plugin for Touc Portal to grab Scree
 For using with MSFS 2020 you have to create and additional virtual (invisable) or real screen for displaying the popped out panel you want to see in Touch Portal. The Panel grabber will grab the content of a specific location and show it in Touch Portal in a Button.
 
 ![](https://github.com/gagagu/MSFSTouchPortalPlugin-PanelGrabber/blob/main/wiki/images/Schematic.png?raw=true)
+
+# Virtual Screen
+If you pop out a MSFS 2020 panel (for example the G1000 panel), it will be displayed in the main view. The grabber is able to show this content also on Touch Portal but it's not really fine to see the Panel always on you main screen. You have to move it anywhere the grabber is able to grab the screen but it's not direct visible, a virtual screen.
+There are two ways (known my me) how to create a virtual screen. 
+
+1) HDMI Dummy
+You can use a HDMI Dummy Plug which emulates a screen on your Graphic card. This is the way i do it and it works without any issues.
+
+2) By Software
+You can create an virtual screen by Software, not tested by me. see [here](https://youtu.be/ybHKFZjSkVY)
+
