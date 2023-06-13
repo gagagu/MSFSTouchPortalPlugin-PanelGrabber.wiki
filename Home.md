@@ -40,3 +40,18 @@ Select "ok" to end the import process.
 <img src="https://github.com/gagagu/MSFSTouchPortalPlugin-PanelGrabber/blob/main/wiki/images/Install05.png" width=20% height=20%>
 
 The plugin is now installed.
+
+# Actions
+The pligun offers some actions, events and states described below.
+
+## Action - Move Window
+
+## Action - Init PanelGrabber
+
+## Action - Grab Frame
+
+## Action - Release Memory
+
+## Event - New Frame Available
+
+## State - 
