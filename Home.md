@@ -54,4 +54,4 @@ The pligun offers some actions, events and states described below.
 
 ## Event - New Frame Available
 
-## State - 
+## State - Cell [x,y]
