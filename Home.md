@@ -21,4 +21,22 @@ Go to the Plugin Folder and download the latest Plugin [here](https://github.com
 
 Start TouchPortal and select the Gear-Symbol in the upper rigt corner.
 
-<img src="https://github.com/gagagu/MSFSTouchPortalPlugin-PanelGrabber/blob/main/wiki/images/Install01.png" width=30% height=30%>
+<img src="https://github.com/gagagu/MSFSTouchPortalPlugin-PanelGrabber/blob/main/wiki/images/Install01.png" width=20% height=20%>
+
+Select "Import plug-in" in the menu.
+
+<img src="https://github.com/gagagu/MSFSTouchPortalPlugin-PanelGrabber/blob/main/wiki/images/Install02.png" width=20% height=20%>
+
+Select the downloaded plugin file in the file browser.
+
+<img src="https://github.com/gagagu/MSFSTouchPortalPlugin-PanelGrabber/blob/main/wiki/images/Install03.png" width=20% height=20%>
+
+Select "Trust Always" in the shown security message.
+
+<img src="https://github.com/gagagu/MSFSTouchPortalPlugin-PanelGrabber/blob/main/wiki/images/Install04.png" width=20% height=20%>
+
+Select "ok" to end the import process.
+
+<img src="https://github.com/gagagu/MSFSTouchPortalPlugin-PanelGrabber/blob/main/wiki/images/Install05.png" width=20% height=20%>
+
+The plugin is now installed.
