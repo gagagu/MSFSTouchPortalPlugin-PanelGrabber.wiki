@@ -20,4 +20,5 @@ You can create an virtual screen by Software, not tested by me. see [here](https
 Go to the Plugin Folder and download the latest Plugin [here](https://github.com/gagagu/MSFSTouchPortalPlugin-PanelGrabber/tree/main/plugin)
 
 Start TouchPortal and select the Gear-Symbol in the upper rigt corner.
+
 <img src="https://github.com/gagagu/MSFSTouchPortalPlugin-PanelGrabber/blob/main/wiki/images/Install01.png" width=30% height=30%>
