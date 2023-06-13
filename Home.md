@@ -66,7 +66,7 @@ Initialisation of the panel grabber. This is needed for performance reasons. It 
 
 So this has to be described more:
 In Touch Portal a Button Icon has a pixel limit of 128x128 pixel but we want to capture more than that. If we use one Icon to display the captured image has to be resized to 128x128 pixel, but this is a little bit small. If we raise the grid size of our button to 2x2 than we can also raise the image size to 128*2 x 128*2.
-
+In my Testpage ([here](https://github.com/gagagu/MSFSTouchPortalPlugin-PanelGrabber/tree/main/pages/Test)) i am using a gridsize of 9x8 so the Image size can be 1152x1024 to capture.
 
 * Compression Level:
 
