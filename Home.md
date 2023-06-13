@@ -45,7 +45,8 @@ The plugin is now installed.
 The pligun offers some actions, events and states described below.
 
 ## Action - Move Window
-This is a helper action to move the invisable screen an back. It needs the following parameters:
+This is a helper action to move the invisable screen an back. It used the following parameters:
+
 * Window Name: The name of the Window, mostly shown in the header of the panel (switch MSFS to windowed mode to see it)
 * Position X: Top left destination position of the window
 * Position Y: Top destination position of the window
@@ -53,6 +54,20 @@ This is a helper action to move the invisable screen an back. It needs the follo
 * height: destination heigt of the window
 
 ## Action - Init PanelGrabber
+Initialisation of the panel grabber. This is needed for performance reasons. It used the following parameters:
+
+* Pos X: Top left position of the rectangle where the grabber will start to capture the screen
+* Pos Y: Top positionof the rectangle where the grabber will start to capture the screen
+* Width: Width of the rectangle where the grabber will capture the screen
+* Height: Height of the rectangle where the grabber will capture the screen
+* Grid X: Cell size on Page grid of you Button in x direction
+* Grid Y: Cell size on Page grid of you Button in z direction
+* Tile Size: Cell size 8,16,32,64 or 128 pixel
+
+So this has to be described more:
+
+
+* Compression Level:
 
 ## Action - Grab Frame
 
