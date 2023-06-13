@@ -65,6 +65,7 @@ Initialisation of the panel grabber. This is needed for performance reasons. It 
 * Tile Size: Cell size 8,16,32,64 or 128 pixel
 
 So this has to be described more:
+In Touch Portal a Button Icon has a pixel limit of 128x128 pixel but we want to capture more than that. If we use one Icon to display the captured image has to be resized to 128x128 pixel, but this is a little bit small. If we raise the grid size of our button to 2x2 than we can also raise the image size to 128*2 x 128*2.
 
 
 * Compression Level:
