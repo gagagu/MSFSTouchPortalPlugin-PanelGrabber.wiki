@@ -45,6 +45,12 @@ The plugin is now installed.
 The pligun offers some actions, events and states described below.
 
 ## Action - Move Window
+This is a helper action to move the invisable screen an back. It needs the following parameters:
+* Window Name: The name of the Window, mostly shown in the header of the panel (switch MSFS to windowed mode to see it)
+* Position X: Top left destination position of the window
+* Position Y: Top destination position of the window
+* width: destination with of the window
+* height: destination heigt of the window
 
 ## Action - Init PanelGrabber
 
