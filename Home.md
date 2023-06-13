@@ -41,7 +41,7 @@ Select "ok" to end the import process.
 
 The plugin is now installed.
 
-# Actions
+# Actions, Events and States
 The pligun offers some actions, events and states described below.
 
 ## Action - Move Window
