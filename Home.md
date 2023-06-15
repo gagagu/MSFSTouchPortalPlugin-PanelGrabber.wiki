@@ -83,4 +83,6 @@ This event will occur when a new captured frame is available.
 ## State - Cell [x,y]
 The value of this state holds the captured frame. You can use the "Change visuals by plug-in state" action (change the icon) with the "MSFS - PanelGrabber - Cell [x,y]=[0,0]" Value to show the image.
 
-### Testpage - Tutorial
+# Tutorials
+
+## Testpage
