@@ -86,3 +86,7 @@ The value of this state holds the captured frame. You can use the "Change visual
 # Tutorials
 
 ## Testpage
+  coming soon
+
+## Garmin G1000
+ coming soon
