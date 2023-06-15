@@ -72,9 +72,14 @@ With "Tile Size" you are able to reduce the image size quality to speed up the c
 * Compression Level: Image compression level 1--100
 
 ## Action - Grab Frame
+This action will tell the plugin to capture one image, if finished, a "New Frame Available" Event will occur.
 
 ## Action - Release Memory
+This action is used at the end when the Plugin is not used anymore to release the used memory.
 
 ## Event - New Frame Available
+This event will occur when a new captured frame is available.
 
 ## State - Cell [x,y]
+The value of this state holds the captured frame. You can use the "Change visuals by plug-in state" action (change the icon) with the "MSFS - PanelGrabber - Cell [x,y]=[0,0]" Value to show the image.
+
