@@ -286,4 +286,6 @@ The value of this state holds the captured frame. You can use the "Change visual
 
 ## Garmin G1000
 
+Create the "MSFS Panel Graber State" value and the "MSFS_Panel_Grabber_Event" like described in the "Test" Tutorial above.
+
 Download all pages [here](https://github.com/gagagu/MSFSTouchPortalPlugin-PanelGrabber/tree/main/pages/G1000) and import it. Sometimes Touch Portal adds a number after the name like "G1000_ALT" to "G1000_ALT0". Rename the pages and remove the numbers. 
