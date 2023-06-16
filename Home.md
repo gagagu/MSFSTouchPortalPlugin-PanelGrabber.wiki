@@ -86,33 +86,51 @@ The value of this state holds the captured frame. You can use the "Change visual
 # Tutorials
 
 ## Testpage
-<img src="https://github.com/gagagu/MSFSTouchPortalPlugin-PanelGrabber/blob/main/wiki/images/TestPage01.png" width=20% height=20%>
-<img src="https://github.com/gagagu/MSFSTouchPortalPlugin-PanelGrabber/blob/main/wiki/images/TestPage02.png" width=20% height=20%>
-<img src="https://github.com/gagagu/MSFSTouchPortalPlugin-PanelGrabber/blob/main/wiki/images/TestPage03.png" width=20% height=20%>
-<img src="https://github.com/gagagu/MSFSTouchPortalPlugin-PanelGrabber/blob/main/wiki/images/TestPage04.png" width=20% height=20%>
-<img src="https://github.com/gagagu/MSFSTouchPortalPlugin-PanelGrabber/blob/main/wiki/images/TestPage05.png" width=20% height=20%>
-<img src="https://github.com/gagagu/MSFSTouchPortalPlugin-PanelGrabber/blob/main/wiki/images/TestPage06.png" width=20% height=20%>
-<img src="https://github.com/gagagu/MSFSTouchPortalPlugin-PanelGrabber/blob/main/wiki/images/TestPage07.png" width=20% height=20%>
-<img src="https://github.com/gagagu/MSFSTouchPortalPlugin-PanelGrabber/blob/main/wiki/images/TestPage08.png" width=20% height=20%>
-<img src="https://github.com/gagagu/MSFSTouchPortalPlugin-PanelGrabber/blob/main/wiki/images/TestPage09.png" width=20% height=20%>
-<img src="https://github.com/gagagu/MSFSTouchPortalPlugin-PanelGrabber/blob/main/wiki/images/TestPage10.png" width=20% height=20%>
-<img src="https://github.com/gagagu/MSFSTouchPortalPlugin-PanelGrabber/blob/main/wiki/images/TestPage11.png" width=20% height=20%>
-<img src="https://github.com/gagagu/MSFSTouchPortalPlugin-PanelGrabber/blob/main/wiki/images/TestPage12.png" width=20% height=20%>
-<img src="https://github.com/gagagu/MSFSTouchPortalPlugin-PanelGrabber/blob/main/wiki/images/TestPage13.png" width=20% height=20%>
-<img src="https://github.com/gagagu/MSFSTouchPortalPlugin-PanelGrabber/blob/main/wiki/images/TestPage14.png" width=20% height=20%>
-<img src="https://github.com/gagagu/MSFSTouchPortalPlugin-PanelGrabber/blob/main/wiki/images/TestPage15.png" width=20% height=20%>
-<img src="https://github.com/gagagu/MSFSTouchPortalPlugin-PanelGrabber/blob/main/wiki/images/TestPage16.png" width=20% height=20%>
-<img src="https://github.com/gagagu/MSFSTouchPortalPlugin-PanelGrabber/blob/main/wiki/images/TestPage17.png" width=20% height=20%>
-<img src="https://github.com/gagagu/MSFSTouchPortalPlugin-PanelGrabber/blob/main/wiki/images/TestPage18.png" width=20% height=20%>
-<img src="https://github.com/gagagu/MSFSTouchPortalPlugin-PanelGrabber/blob/main/wiki/images/TestPage19.png" width=20% height=20%>
-<img src="https://github.com/gagagu/MSFSTouchPortalPlugin-PanelGrabber/blob/main/wiki/images/TestPage20.png" width=20% height=20%>
-<img src="https://github.com/gagagu/MSFSTouchPortalPlugin-PanelGrabber/blob/main/wiki/images/TestPage21.png" width=20% height=20%>
-<img src="https://github.com/gagagu/MSFSTouchPortalPlugin-PanelGrabber/blob/main/wiki/images/TestPage22.png" width=20% height=20%>
-<img src="https://github.com/gagagu/MSFSTouchPortalPlugin-PanelGrabber/blob/main/wiki/images/TestPage23.png" width=20% height=20%>
-<img src="https://github.com/gagagu/MSFSTouchPortalPlugin-PanelGrabber/blob/main/wiki/images/TestPage24.png" width=20% height=20%>
-<img src="https://github.com/gagagu/MSFSTouchPortalPlugin-PanelGrabber/blob/main/wiki/images/TestPage25.png" width=20% height=20%>
-<img src="https://github.com/gagagu/MSFSTouchPortalPlugin-PanelGrabber/blob/main/wiki/images/TestPage26.png" width=20% height=20%>
-<img src="https://github.com/gagagu/MSFSTouchPortalPlugin-PanelGrabber/blob/main/wiki/images/TestPage27.png" width=20% height=20%>
+<img src="https://github.com/gagagu/MSFSTouchPortalPlugin-PanelGrabber/blob/main/wiki/images/TestPage01.png" width=30% height=30%>
+
+***
+
+<img src="https://github.com/gagagu/MSFSTouchPortalPlugin-PanelGrabber/blob/main/wiki/images/TestPage02.png" width=30% height=30%>
+
+***
+
+<img src="https://github.com/gagagu/MSFSTouchPortalPlugin-PanelGrabber/blob/main/wiki/images/TestPage03.png" width=30% height=30%>
+
+***
+
+<img src="https://github.com/gagagu/MSFSTouchPortalPlugin-PanelGrabber/blob/main/wiki/images/TestPage04.png" width=30% height=30%>
+
+***
+
+<img src="https://github.com/gagagu/MSFSTouchPortalPlugin-PanelGrabber/blob/main/wiki/images/TestPage05.png" width=30% height=30%>
+
+***
+
+<img src="https://github.com/gagagu/MSFSTouchPortalPlugin-PanelGrabber/blob/main/wiki/images/TestPage06.png" width=30% height=30%>
+
+***
+
+<img src="https://github.com/gagagu/MSFSTouchPortalPlugin-PanelGrabber/blob/main/wiki/images/TestPage07.png" width=30% height=30%>
+<img src="https://github.com/gagagu/MSFSTouchPortalPlugin-PanelGrabber/blob/main/wiki/images/TestPage08.png" width=30% height=30%>
+<img src="https://github.com/gagagu/MSFSTouchPortalPlugin-PanelGrabber/blob/main/wiki/images/TestPage09.png" width=30% height=30%>
+<img src="https://github.com/gagagu/MSFSTouchPortalPlugin-PanelGrabber/blob/main/wiki/images/TestPage10.png" width=30% height=30%>
+<img src="https://github.com/gagagu/MSFSTouchPortalPlugin-PanelGrabber/blob/main/wiki/images/TestPage11.png" width=30% height=30%>
+<img src="https://github.com/gagagu/MSFSTouchPortalPlugin-PanelGrabber/blob/main/wiki/images/TestPage12.png" width=30% height=30%>
+<img src="https://github.com/gagagu/MSFSTouchPortalPlugin-PanelGrabber/blob/main/wiki/images/TestPage13.png" width=30% height=30%>
+<img src="https://github.com/gagagu/MSFSTouchPortalPlugin-PanelGrabber/blob/main/wiki/images/TestPage14.png" width=30% height=30%>
+<img src="https://github.com/gagagu/MSFSTouchPortalPlugin-PanelGrabber/blob/main/wiki/images/TestPage15.png" width=30% height=30%>
+<img src="https://github.com/gagagu/MSFSTouchPortalPlugin-PanelGrabber/blob/main/wiki/images/TestPage16.png" width=30% height=30%>
+<img src="https://github.com/gagagu/MSFSTouchPortalPlugin-PanelGrabber/blob/main/wiki/images/TestPage17.png" width=30% height=30%>
+<img src="https://github.com/gagagu/MSFSTouchPortalPlugin-PanelGrabber/blob/main/wiki/images/TestPage18.png" width=30% height=30%>
+<img src="https://github.com/gagagu/MSFSTouchPortalPlugin-PanelGrabber/blob/main/wiki/images/TestPage19.png" width=30% height=30%>
+<img src="https://github.com/gagagu/MSFSTouchPortalPlugin-PanelGrabber/blob/main/wiki/images/TestPage20.png" width=30% height=30%>
+<img src="https://github.com/gagagu/MSFSTouchPortalPlugin-PanelGrabber/blob/main/wiki/images/TestPage21.png" width=30% height=30%>
+<img src="https://github.com/gagagu/MSFSTouchPortalPlugin-PanelGrabber/blob/main/wiki/images/TestPage22.png" width=30% height=30%>
+<img src="https://github.com/gagagu/MSFSTouchPortalPlugin-PanelGrabber/blob/main/wiki/images/TestPage23.png" width=30% height=30%>
+<img src="https://github.com/gagagu/MSFSTouchPortalPlugin-PanelGrabber/blob/main/wiki/images/TestPage24.png" width=30% height=30%>
+<img src="https://github.com/gagagu/MSFSTouchPortalPlugin-PanelGrabber/blob/main/wiki/images/TestPage25.png" width=30% height=30%>
+<img src="https://github.com/gagagu/MSFSTouchPortalPlugin-PanelGrabber/blob/main/wiki/images/TestPage26.png" width=30% height=30%>
+<img src="https://github.com/gagagu/MSFSTouchPortalPlugin-PanelGrabber/blob/main/wiki/images/TestPage27.png" width=30% height=30%>
 
 ## Garmin G1000
  coming soon
